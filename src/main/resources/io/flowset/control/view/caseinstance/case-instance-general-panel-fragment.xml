@@ -37,7 +37,7 @@
                     </formLayout>
                 </vbox>
                 <vbox themeNames="spacing-xs" classNames="shadow-s p-s decision-details-actions-panel" width="min-content">
-                    <button id="infoBtn" icon="INFO_CIRCLE" title="msg://io.flowset.control.view.caseinstance/viewCaseInstanceInformation.title"
+                    <button id="infoBtn" icon="INFO_CIRCLE" title="msg://io.flowset.control.view.caseinstance/viewCaseInstanceInformation"
                             classNames="bordered-button" themeNames="small"/>
                 </vbox>
             </flexLayout>
